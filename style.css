@@ -1,0 +1,402 @@
+@font-face {
+    font-family: logo;
+    src: url(./Mona-Sans-870dff5a10221ba7d01cc47eca10d0b2f911bd4196bb941985490bd8c7363cd9.woff2);
+}
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#main{
+    height: 100%;
+    width: 100%;
+}
+
+#nav{
+    height: 10%;
+    width: 100%;
+    margin-top: 4px;
+    display: flex;
+    align-items: center;
+    padding-left: 40px;
+    padding-right: 40px;
+    gap: 90px;
+    position: relative;
+}
+.logo{
+    font-size:22px ;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.four{
+    display: flex;
+    gap: 40px;
+    font-size: 17px;
+}
+.login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: 40px;
+}
+.sign button{
+    font-size: 17px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 55px;
+    background-color: white;
+    
+    width: 90px;
+    border-radius:50px;
+    border: none;
+}
+.log button{
+    font-size: 17px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 55px;
+    background-color: rgba(0, 0, 0, 0.74);
+    width: 90px;
+    border-radius:50px;
+    border: none;
+    color: white;
+}
+#center{
+    padding-top:20px ;
+    height: 75%;
+    width: 100%;
+    
+    padding-left:75px ;
+    padding-right: 75px;
+    display: flex;
+}
+#left{
+    width: 50%;
+    height: 100%;
+    
+}
+#right{
+    width: 50%;
+    height: 80%;
+    padding-bottom: 100px;
+    
+}
+
+#left h1{
+    font-size: 48px;
+}
+#left .p1{
+    margin-top: 15px;
+}
+
+#firstbutton{
+    margin-top: 40px;
+    height: 40px;
+    width: 330px;
+    display: flex;
+    gap: 20px;
+
+}
+#firstbutton button{
+    font-size: 16px;
+    height: 35px;
+    width: 100px;
+    border-radius: 40px;
+    border: none;
+    background-color: white;  
+}
+#firstbutton button:hover{
+    background-color: #f3f3f6;
+    cursor: pointer;
+}
+#firstbutton i{
+    font-size: 18px;
+}
+
+#left input{
+    background-color: #F3F3F6;
+    margin-top: 8px;
+    width: 470px;
+    height: 54px;
+    border-radius: 30px;
+    border: none;
+    padding-left: 20px;
+}
+#secondbuttons{
+    margin-left: 6px;
+    margin-top: 24px;
+    display: flex;
+    width: 400px;
+    height: 35px;
+    gap: 10px;
+    
+    align-items: center;
+
+}
+#secondbuttons button{
+    height: 31px;
+    width: 100px;
+    font-size: 11px;
+    border-radius: 20px;
+    border: 1px solid gray;
+    font-weight: 500;
+    background-color: white;
+}
+
+#bottom{
+    height: 10%;
+    width: 89%;
+    background-color: #f7f7f8;
+    margin-left: 75px;
+    margin-right: 75px;
+    display: flex;
+    border-radius: 10px;
+    align-items: center;
+}
+
+#bottom button{
+    font-size: 14px;
+    font-weight: 600;
+    height: 40px;
+    width: 200px;
+    border-radius: 20px;
+    border: none;
+    background-color: white;
+    
+}
+#bottom p{
+    margin-left: 20px;
+    font-size: 14px;
+    font-weight: 300;
+    color: rgb(128, 128, 128);
+}
+
+#nav2{
+    margin-top: 30px;
+    height: 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 75px;
+    padding-right: 75px;
+}
+.popular{
+    height: 55%;
+    width: 110px;
+    border: 1px solid gray ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+.center2{
+    display: flex;
+    gap: 40px;
+    font-size: 17px;
+    font-weight: 400;
+    align-items: center;
+    
+
+}
+
+.fillters{
+    height: 55%;
+    width: 110px;
+    border: 1px solid gray;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    border-radius: 25px;
+}
+
+.discover
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    border: none;
+    height: 35px;
+    width: 90px;
+    background-color: #F3F3F6;
+}
+
+#boxes{
+    height: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    width: 100%;
+    padding-left: 75px;
+    padding-right: 75px;
+    
+}
+
+.box{
+    
+    color: black;
+    height: 49%;
+    width: 24%;
+    
+
+}
+
+.img1{
+    position: relative;
+    height: 80%;
+    width: 100%;
+    
+     overflow: hidden; 
+}
+.box .img1 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.box .info{
+    height: 20%;
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    
+
+}
+.info .img{
+    margin-left: 10px;
+    height: 60%;
+    width: 12%;
+    border-radius: 50%;
+    background-color: black;
+    background-image: url(https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cG9ydHJhaXR8ZW58MHx8MHx8fDA%3D);
+    
+    background-size: cover;
+    
+}
+.info .name{
+    margin-left:10px  ;
+}
+.info .like{
+    margin-left: 50px;
+}
+.info .view{
+    margin-left:10px ;
+
+}
+.hide
+{
+    position: absolute;
+    bottom: -25%;
+    width: 100%;
+    height: 25%;
+    color: white;
+    transition: all ease ;
+    background: linear-gradient(transparent,black);
+}
+
+.img1:hover .hide{
+    bottom: 0%;
+
+}
+.hide .hideinfo{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    
+}
+.hide .hideinfo{
+    margin-left: 10%;
+    font-size: 19px;
+    font-weight: 400;
+}
+
+.hideinfo .i{
+    margin-left: 10%;
+    height: 35px;
+    width: 100px;
+    display: flex;
+    gap: 20px;
+    
+}
+.i i{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    height: 40px;
+    width: 40px;
+    border-radius: 20px;
+    background-color: #F3F3F6;
+}
+
+.info .img2{
+    margin-left: 10px;
+    height: 60%;
+    width: 12%;
+    border-radius: 50%;
+    background-color: black;
+    background-image: url(https://cdn.dribbble.com/users/2710439/avatars/small/6fdff994c0eb1767b813d66f4fb1f5e5.jpg?1702128074);
+    
+    background-size: cover;
+    
+}
+.info .img3{
+    margin-left: 10px;
+    height: 60%;
+    width: 12%;
+    border-radius: 50%;
+    background-color: black;
+    background-image: url(https://cdn.dribbble.com/users/11591/avatars/original/MIkeymike_avatar_2.jpg?1305133936);
+    
+    background-size: cover;
+    
+}
+.info .img4{
+    margin-left: 10px;
+    height: 60%;
+    width: 12%;
+    border-radius: 50%;
+    background-color: black;
+    background-image: url(https://cdn.dribbble.com/users/677572/avatars/small/cd94b72f04f84b0dcf1c1ee3f6bdf2b9.png?1634627780);    
+    background-size: cover;
+    
+}
+.info .img5{
+    margin-left: 10px;
+    height: 60%;
+    width: 12%;
+    border-radius: 50%;
+    background-color: black;
+    background-image: url(https://cdn.dribbble.com/users/1057940/avatars/small/f068710cc8e5fcebcbcd8f1f75d1b4ef.gif?1732126488);
+    background-size: cover;
+    
+}
+.info .img6{
+    margin-left: 10px;
+    height: 60%;
+    width: 12%;
+    border-radius: 50%;
+    background-color: black;
+    background-image: url(https://cdn.dribbble.com/users/1700393/avatars/small/4321e40fb501ef264d3c9d9d996ad652.png?1698337873);
+    background-size: cover;
+    
+}
+.info .img7{
+    margin-left: 10px;
+    height: 60%;
+    width: 12%;
+    border-radius: 50%;
+    background-color: black;
+    background-image: url(https://cdn.dribbble.com/users/1161944/avatars/small/000b49702255f46500c452fb23a4b3b0.jpeg?1713435736);
+    background-size: cover;
+    
+}
